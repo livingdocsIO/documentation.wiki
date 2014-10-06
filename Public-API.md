@@ -2,7 +2,7 @@ The public API is read-only. It allows you to get the content that you could oth
 The public API is used to create delivery apps for your content, e.g., a blogging app, or a magazine start page.
 
 The following pages will help you to start working with the public API:
-- [Available Endpoints](https://github.com/upfrontIO/livingdocs-api/wiki/Public-API-Endpoints)
-- [Errors returned by the API](https://github.com/upfrontIO/livingdocs-api/wiki/API-Errors)
+- [Available Endpoints](https://github.com/upfrontIO/livingdocs/wiki/Public-API-Endpoints)
+- [Errors returned by the API](https://github.com/upfrontIO/livingdocs/wiki/API-Errors)
 - [Sample implementation - Node.JS Blog](https://github.com/marcbachmann/livingdocs-delivery)
 - [Sample implementation - Meteor.JS real-time/mobile](https://github.com/gabrielhase/livingdocs-stream)
