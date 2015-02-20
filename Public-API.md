@@ -4,5 +4,6 @@ The public API is used to create delivery apps for your content, e.g., a bloggin
 The following pages will help you to start working with the public API:
 - [Available Endpoints](https://github.com/upfrontIO/livingdocs/wiki/Public-API-Endpoints)
 - [Errors returned by the API](https://github.com/upfrontIO/livingdocs/wiki/API-Errors)
+- [Webhooks](https://github.com/upfrontIO/livingdocs/wiki/Webhooks) currently only with admin access
 - [Sample implementation - Node.JS Blog](https://github.com/marcbachmann/livingdocs-delivery)
 - [Sample implementation - Meteor.JS real-time/mobile](https://github.com/gabrielhase/livingdocs-stream)
