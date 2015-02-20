@@ -1,6 +1,6 @@
 # Public API
 
-### `GET /publications/public` 
+### `GET /public/publications` 
 
 #### Description
 
@@ -10,15 +10,16 @@ Gets a list of published documents. This will be most useful to create pages to 
 
 | Property      | Type    | Default  | Description
 | ------------- | ------- | -------- | -------------
-| `space_id`    | integer | -        | **optional**, only get documents belonging to a space (shared account)
+| `space`    | integer | -        | **required**, only get documents belonging to a space (shared account)
 | `limit`       | integer | 50       | **optional**, used for pagination, how many results per page (offset)
 | `offset`      | integer | 0        | **optional**, used for pagination, the page of the pagination that is returned
+| `fields`      | string  | -        | **optional**, used to include fields in the respond. e.g. id, document_id, data, html
 | `callback`    | string  | -        | **optional**, a callback function that gets called (jsonp), if you don't specify this you'll just get back a json response
 
 #### Example Request
 
 ```bash
-curl curl http://localhost:9090/publications/public?limit=1&space_id=1
+curl http://localhost:9090/public/publications?limit=1&space=1
 ```
 
 #### Response
@@ -49,7 +50,7 @@ curl curl http://localhost:9090/publications/public?limit=1&space_id=1
 - The `data/metadata` field contains structured publication-time information about a document. Typically, you use information from the `metadata` field for content that you require to be there, e.g., a title, and the livingdocs document tree to get optional content, e.g., videos if there are any in the document. 
 
 
-### `GET /publications/public/:id` 
+### `GET /public/publications/:id` 
 
 #### Description
 
@@ -65,7 +66,7 @@ Gets a sinlge published document by id. This endpoint is mostly used to create t
 #### Example Request
 
 ```bash
-curl curl http://localhost:9090/publications/public/2
+curl curl http://localhost:9090/public/publications/2
 ```
 
 #### Response
